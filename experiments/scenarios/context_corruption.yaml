@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-003",
+    "name": "context_corruption"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "mapping",
+    "failure_type": "context_corruption"
+  }
+}

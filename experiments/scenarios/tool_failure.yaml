@@ -1,0 +1,11 @@
+experiment:
+  id: EXP-008
+  name: temporary_tool_failure
+  dataset_size: 1000
+  agent_count: 10
+  orchestration: parallel
+failure_injection:
+  enabled: true
+  target: lookup
+  failure_type: tool_timeout
+  fail_first_n_attempts: 2

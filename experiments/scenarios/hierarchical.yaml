@@ -1,0 +1,8 @@
+{
+  "experiment": {
+    "id": "EXP-018",
+    "name": "hierarchical",
+    "agent_count": 10,
+    "orchestration": "hierarchical"
+  }
+}

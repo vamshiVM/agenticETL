@@ -1,0 +1,15 @@
+experiment:
+  id: EXP-023
+  name: partial_load_rollback
+  dataset_size: 1000
+  agent_count: 20
+  orchestration: hierarchical
+recovery:
+  commit_batches: true
+failure_injection:
+  enabled: true
+  target: load
+  failure_type: partial_load_failure
+  trigger:
+    batch_number: 3
+    fail_first_n_attempts: 1

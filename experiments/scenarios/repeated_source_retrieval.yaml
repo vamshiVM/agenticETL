@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-005",
+    "name": "repeated_source_retrieval"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "extract",
+    "failure_type": "repeated_retrieval"
+  }
+}

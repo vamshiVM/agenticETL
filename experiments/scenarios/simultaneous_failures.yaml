@@ -1,0 +1,12 @@
+experiment:
+  id: EXP-024
+  name: simultaneous_failures
+  agent_count: 10
+  orchestration: parallel
+failure_injection:
+  - enabled: true
+    target: lookup
+    failure_type: tool_timeout
+  - enabled: true
+    target: duplicates
+    failure_type: agent_exception

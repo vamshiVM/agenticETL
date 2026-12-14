@@ -1,0 +1,11 @@
+.env
+.venv/
+.deps/
+.test-deps/
+__pycache__/
+.pytest_cache/
+data/
+results/
+checkpoints/
+experiments/runs/
+/archived-*/

@@ -1,0 +1,5 @@
+experiment:
+  id: EXP-001
+  name: normal_execution
+  dataset_size: 1000
+  mode: both

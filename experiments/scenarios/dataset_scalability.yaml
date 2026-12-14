@@ -1,0 +1,8 @@
+{
+  "experiment": {
+    "id": "EXP-025",
+    "name": "dataset_scalability",
+    "dataset_size": 100000,
+    "mode": "baseline"
+  }
+}

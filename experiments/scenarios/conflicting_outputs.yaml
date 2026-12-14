@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-007",
+    "name": "conflicting_outputs"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "validate",
+    "failure_type": "conflicting_output"
+  }
+}

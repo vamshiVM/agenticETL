@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-012",
+    "name": "non_progressing_loop"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "profile",
+    "failure_type": "non_progressing_loop"
+  }
+}

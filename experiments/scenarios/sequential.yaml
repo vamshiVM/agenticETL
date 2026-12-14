@@ -1,0 +1,7 @@
+{
+  "experiment": {
+    "id": "EXP-015",
+    "name": "sequential",
+    "orchestration": "sequential"
+  }
+}

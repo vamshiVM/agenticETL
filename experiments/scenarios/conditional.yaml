@@ -1,0 +1,9 @@
+{
+  "experiment": {
+    "id": "EXP-017",
+    "name": "conditional",
+    "agent_count": 10,
+    "orchestration": "conditional",
+    "defect_rate": 0
+  }
+}

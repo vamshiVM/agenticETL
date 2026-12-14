@@ -1,0 +1,7 @@
+{
+  "experiment": {
+    "id": "EXP-014",
+    "name": "isolated_context",
+    "context_mode": "isolated"
+  }
+}

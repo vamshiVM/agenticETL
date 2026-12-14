@@ -1,0 +1,10 @@
+{
+  "experiment": {
+    "id": "EXP-027",
+    "name": "schema_drift"
+  },
+  "defect_rates": {
+    "schema_change": 1,
+    "unexpected_column": 1
+  }
+}

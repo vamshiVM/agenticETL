@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-010",
+    "name": "agent_failure"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "profile",
+    "failure_type": "agent_exception"
+  }
+}

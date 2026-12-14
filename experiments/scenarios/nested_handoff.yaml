@@ -1,0 +1,8 @@
+experiment:
+  id: EXP-029
+  name: nested_handoff
+failure_injection:
+  enabled: true
+  target: mapping
+  failure_type: nested_handoff
+

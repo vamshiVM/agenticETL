@@ -1,0 +1,9 @@
+{
+  "experiment": {
+    "id": "EXP-022",
+    "name": "valid_alternative",
+    "agent_count": 20,
+    "orchestration": "parallel",
+    "context_mode": "isolated"
+  }
+}

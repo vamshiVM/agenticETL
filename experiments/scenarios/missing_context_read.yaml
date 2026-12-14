@@ -1,0 +1,8 @@
+experiment:
+  id: EXP-030
+  name: missing_context_read
+failure_injection:
+  enabled: true
+  target: mapping
+  failure_type: missing_context_read
+

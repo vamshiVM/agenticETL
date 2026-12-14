@@ -1,0 +1,10 @@
+experiment:
+  id: EXP-031
+  name: cross_agent_profile
+  agent_count: 10
+  orchestration: parallel
+failure_injection:
+  enabled: true
+  target: lookup
+  failure_type: cross_agent_profile
+

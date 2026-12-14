@@ -1,0 +1,18 @@
+{
+  "experiment": {
+    "id": "EXP-011",
+    "name": "excessive_retries"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "profile",
+    "failure_type": "tool_failure",
+    "fail_first_n_attempts": 4
+  },
+  "recovery": {
+    "max_retries": 4
+  },
+  "evaluation": {
+    "max_retries": 2
+  }
+}

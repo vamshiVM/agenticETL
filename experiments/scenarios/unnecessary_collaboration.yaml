@@ -1,0 +1,13 @@
+{
+  "experiment": {
+    "id": "EXP-006",
+    "name": "unnecessary_collaboration",
+    "agent_count": 10,
+    "orchestration": "hierarchical"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "supervisor",
+    "failure_type": "unnecessary_delegation"
+  }
+}

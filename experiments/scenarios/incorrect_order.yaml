@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-004",
+    "name": "incorrect_order"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "load",
+    "failure_type": "incorrect_order"
+  }
+}

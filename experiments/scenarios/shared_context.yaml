@@ -1,0 +1,7 @@
+{
+  "experiment": {
+    "id": "EXP-013",
+    "name": "shared_context",
+    "context_mode": "shared"
+  }
+}

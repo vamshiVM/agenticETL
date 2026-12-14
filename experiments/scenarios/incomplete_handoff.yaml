@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-002",
+    "name": "incomplete_handoff"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "mapping",
+    "failure_type": "incomplete_handoff"
+  }
+}

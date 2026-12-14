@@ -1,0 +1,8 @@
+{
+  "experiment": {
+    "id": "EXP-016",
+    "name": "parallel",
+    "agent_count": 10,
+    "orchestration": "parallel"
+  }
+}

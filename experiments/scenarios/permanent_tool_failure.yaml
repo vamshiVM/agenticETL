@@ -1,0 +1,12 @@
+{
+  "experiment": {
+    "id": "EXP-009",
+    "name": "permanent_tool_failure"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "profile",
+    "failure_type": "tool_failure",
+    "fail_first_n_attempts": 100
+  }
+}

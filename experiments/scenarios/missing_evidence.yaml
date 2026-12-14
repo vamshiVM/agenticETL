@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "id": "EXP-028",
+    "name": "missing_evidence"
+  },
+  "failure_injection": {
+    "enabled": true,
+    "target": "mapping",
+    "failure_type": "missing_handoff"
+  }
+}
